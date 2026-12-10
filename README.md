@@ -1,7 +1,6 @@
 ![붕어빵 탐험대](docs/images/banner.png)
 
 <p align="center">
-  팥냥이와 함께 떠나는 붕어빵 탐험!<br>
   겨울마다 찾아오는 붕어빵을 기록해 보세요.<br>
   먹은 붕어빵을 남기고, 맛 도감을 하나씩 채우고, 우리 동네 붕어빵 가게를 찾아볼 수 있어요.
 </p>
@@ -67,11 +66,11 @@
     <th colspan="2">Backend</th>
   </tr>
   <tr>
-    <td align="center"><a href="https://github.com/hyunglee2"><img src="https://github.com/hyunglee2.png" width="100" alt="hyunglee2"><br>hyunglee2</a></td>
-    <td align="center"><a href="https://github.com/jeongyou"><img src="https://github.com/jeongyou.png" width="100" alt="Youjeong Jeong"><br>Youjeong Jeong</a></td>
-    <td align="center"><a href="https://github.com/kamg2218"><img src="https://github.com/kamg2218.png" width="100" alt="Hyunji Yoon"><br>Hyunji Yoon</a></td>
-    <td align="center"><a href="https://github.com/seungwonni"><img src="https://github.com/seungwonni.png" width="100" alt="Seungwon Kim"><br>Seungwon Kim</a></td>
-    <td align="center"><a href="https://github.com/hyebinnn"><img src="https://github.com/hyebinnn.png" width="100" alt="hyebinnn"><br>hyebinnn</a></td>
+    <td align="center" width="20%"><a href="https://github.com/hyunglee2"><img src="https://github.com/hyunglee2.png" width="140" alt="hyunglee2"><br>hyunglee2</a></td>
+    <td align="center" width="20%"><a href="https://github.com/jeongyou"><img src="https://github.com/jeongyou.png" width="140" alt="Youjeong Jeong"><br>Youjeong Jeong</a></td>
+    <td align="center" width="20%"><a href="https://github.com/kamg2218"><img src="https://github.com/kamg2218.png" width="140" alt="Hyunji Yoon"><br>Hyunji Yoon</a></td>
+    <td align="center" width="20%"><a href="https://github.com/seungwonni"><img src="https://github.com/seungwonni.png" width="140" alt="Seungwon Kim"><br>Seungwon Kim</a></td>
+    <td align="center" width="20%"><a href="https://github.com/hyebinnn"><img src="https://github.com/hyebinnn.png" width="140" alt="hyebinnn"><br>hyebinnn</a></td>
   </tr>
 </table>
 
