@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <b>👉 <a href="https://bunglog.coreluma.kr">붕어빵 탐험대 바로가기</a></b> — 모바일에서 이용하는 걸 추천해요.
+  <img src="docs/images/logo-icon.png" width="24" height="24" align="absmiddle" alt=""> <b><a href="https://bunglog.coreluma.kr">붕어빵 탐험대 바로가기</a></b> — 모바일에서 이용하는 걸 추천해요.
 </p>
 
 ## 주요 기능
