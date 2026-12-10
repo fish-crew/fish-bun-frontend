@@ -49,30 +49,7 @@
 
 ## 시스템 구조
 
-```mermaid
-flowchart LR
-    User["사용자<br/>(모바일 웹)"]
-
-    subgraph FE["fish-bun-frontend"]
-        Nginx["Nginx<br/>React 정적 파일"]
-    end
-
-    subgraph BE["fish-bun-backend"]
-        Spring["Spring Boot<br/>REST API · Security"]
-        WS["WebSocket<br/>STOMP / SockJS"]
-        DB[(MySQL)]
-    end
-
-    Kakao["Kakao<br/>OAuth2 · 지도 · 공유"]
-
-    User -->|"HTTPS"| Nginx
-    User -->|"/api"| Spring
-    User <-->|"/api/ws 실시간 투표"| WS
-    Spring --> DB
-    WS --> DB
-    Spring <-->|"OAuth2 로그인"| Kakao
-    User -->|"Kakao JS SDK·지도"| Kakao
-```
+![시스템 구조도](docs/images/architecture.png)
 
 - 프론트엔드(이 저장소)는 React로 만들어 Nginx로 제공하고, 백엔드([fish-bun-backend](https://github.com/fish-crew/fish-bun-backend))는 Spring Boot로 만들었어요.
 - 로그인은 카카오 OAuth2를 사용해요.
@@ -80,26 +57,7 @@ flowchart LR
 
 ### 서비스 흐름
 
-```mermaid
-flowchart TD
-    Login["카카오 로그인"] -->|첫 방문| Nickname["닉네임 설정 · 튜토리얼"]
-    Login --> Main["메인"]
-    Nickname --> Main
-
-    Main --> Add["붕어빵 기록"]
-    Add --> Report["새로운 맛 제보"]
-    Main --> Book["도감"]
-    Book --> BookDetail["맛 상세 · 별점"]
-    Main --> Calendar["캘린더"]
-    Calendar --> Detail["기록 상세"]
-    Main --> Debate["토론"]
-    Debate --> DebatePost["실시간 투표 · 댓글"]
-    Main --> Map["붕어빵 지도"]
-    Map --> Store["가게 정보"]
-    Map --> MapRegister["가게 등록"]
-
-    Game["붕어빵 취향 테스트<br/>(로그인 불필요)"] --> GameResult["나의 붕어빵 결과 · 공유"]
-```
+![서비스 흐름도](docs/images/service-flow.png)
 
 ## 팀 멤버
 
